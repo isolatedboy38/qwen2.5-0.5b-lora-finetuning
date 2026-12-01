@@ -9,7 +9,7 @@ It runs on a free Google Colab **T4 GPU**.
 ## What it does
 
 1. **Checks the GPU** and confirms CUDA is available.
-2. **Loads the data**: chat-format JSONL (`system` / `user` / `assistant` messages). There are 124 training rows and 15 validation rows.
+2. **Loads the data**: chat-format JSONL (`system` / `user` / `assistant` messages).
 3. **Adds LoRA adapters** with PEFT to every attention and MLP projection (`q/k/v/o_proj`, `gate/up/down_proj`). The settings are r=16, alpha=32 and dropout=0.05.
    - It trains only **8.8M of 503M parameters (1.75%)**. The base weights stay frozen.
 4. **Trains with a plain PyTorch loop**, without the HF Trainer:
