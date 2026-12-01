@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+qwen05b-healthcare-adapter/
+*.safetensors
+.DS_Store
