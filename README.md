@@ -1,10 +1,10 @@
-# Fine-tuning Qwen2.5 with LoRA for medical triage answers
+# Fine-tuning Qwen2.5-0.5B with LoRA for medical triage answers
 
 This notebook fine-tunes **Qwen2.5-0.5B-Instruct** with **LoRA** adapters so it gives short triage-style answers to health questions: what the symptoms probably mean, what to do now, and when to see a doctor.
 
 It runs on a free Google Colab **T4 GPU**.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/isolatedboy38/qwen2.5-lora-finetuning/blob/main/qwen_lora_finetuning.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/isolatedboy38/qwen2.5-0.5b-lora-finetuning/blob/main/qwen2.5_0.5B_lora_finetuning.ipynb)
 
 ## What it does
 
